@@ -1,44 +1,79 @@
-# Alfred Muriu
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Alfred Muriu. Applied AI products and business systems." width="100%">
+</picture>
 
-Full-stack developer in Nairobi, building applied AI products and business systems for the Kenyan market. I study Informatics and Computer Science at Strathmore University and co-founded Selene, an AI study assistant for university students.
+<p>
+  <a href="https://alfredmuriu.xyz"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/alfred-muriu-738241260"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:alfredmuriu19@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-I'm looking for a software development or cybersecurity attachment in Nairobi from January 2027.
+I'm a full-stack developer in Nairobi and co-founder of [Selene](https://selenos.world), an AI study assistant for Kenyan university students. I'm studying Informatics and Computer Science at Strathmore University, and I represented Kenya at two International Mathematical Olympiads.
 
-[Portfolio](https://alfredmuriu.xyz) · [LinkedIn](https://www.linkedin.com/in/alfred-muriu-738241260) · [Email](mailto:alfredmuriuformal@gmail.com)
+**Looking for:** a software development or cybersecurity attachment in Nairobi from January 2027.
 
-## Code you can read here
+## Featured projects
 
-**[Agrikima platform](https://github.com/alfredmuriu/kimita)** · Next.js, TypeScript, Supabase, Claude API, Vertex AI
-The website and internal tools for an animal health company: a product catalogue and blog, an AI marketing agent, a WhatsApp chatbot, a farmer data system, and a feed calculator that uses linear programming to find the cheapest mix. Live at [agrikima.co.ke](https://agrikima.co.ke).
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://selenos.world">Selene Study OS</a></h3>
+<p>Personalised study support with a knowledge graph for each student, spaced repetition before exams and M-Pesa payments. Requests are routed across several AI models to keep it affordable.</p>
+<p><code>Django</code> <code>PostgreSQL</code> <code>Claude</code> <code>Gemini</code> <code>Ollama</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Kwendo-sean/WaterSense">WaterSense AI</a></h3>
+<p>A controller that runs home water pumps, stops them when a sensor fails, and warns about leaks and dry running. Team project and Strathmore Ideas Fest 2026 finalist.</p>
+<p><code>ESP32</code> <code>Arduino</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/alfredmuriu/kimita">Agrikima platform</a></h3>
+<p>Company website, a marketing agent that posts to five social platforms, a WhatsApp chatbot, and a calculator that finds the cheapest feed mix that meets nutrition targets.</p>
+<p><code>Next.js</code> <code>Supabase</code> <code>Claude</code> <code>Vertex AI</code> <code>WhatsApp API</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://siteledger-three.vercel.app">SiteLedger</a></h3>
+<p>An ERP for construction firms covering bills of quantities, budgets, procurement, subcontractors, site inventory and labour. Job costing compares actual spend with the budget.</p>
+<p><code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code> <code>NextAuth</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/alfredmuriu/SemProject_MLEngine">FlockWise</a></h3>
+<p>Forecasts a poultry flock's laying rate up to 8 weeks ahead and flags trouble early. Average error is 2.5 to 2.9 points on flocks it had never seen. Group coursework.</p>
+<p><code>Python</code> <code>scikit-learn</code> <code>FastAPI</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>LocBot</h3>
+<p>Turns one photo of a place into a decision card: what is there, which competitors are nearby and what to do next. It still returns a result when the AI service is down. Co-developed.</p>
+<p><code>Django</code> <code>Celery</code> <code>Redis</code> <code>Claude</code> <code>Google Maps</code> <code>Flutter</code></p>
+</td>
+</tr>
+</table>
 
-**[FlockWise](https://github.com/alfredmuriu/SemProject_MLEngine)** · Python, scikit-learn, FastAPI
-Forecasts a poultry flock's laying rate 1, 4 and 8 weeks ahead and warns when it is heading below the breed standard. Tested only on flocks the model had never seen, it is off by 2.5 to 2.9 percentage points on average and beats all three rule-based baselines. University group project.
-
-**[Accountability Partner](https://github.com/alfredmuriu/Accountabilty_Partner)** · Node.js, Claude API, Twilio, Supabase
-A WhatsApp bot that asks for your commitments each morning, checks on them in the evening and sends a weekly summary. Runs on serverless functions, with no always-on server.
-
-**[Blood Donation Management System](https://github.com/alfredmuriu/BloodDonationManagementSystem)** · Django, MySQL
-Role-based dashboards for donors, hospitals, ambulance operators and administrators, with donor eligibility checks. University team project.
-
-## Other work
-
-- **[Selene](https://selenos.world)**: AI study assistant that answers from a student's own notes. I'm co-founder and backend engineer. Django, PostgreSQL, Claude and Gemini APIs, M-Pesa.
-- **[WaterSense AI](https://github.com/Kwendo-sean/WaterSense)**: water monitoring and early-warning prototype, built with a team. Ideas Fest 2026 finalist. FastAPI, React, PostgreSQL.
-- **[SiteLedger](https://siteledger-three.vercel.app/login)**: construction ERP. Next.js, Prisma, PostgreSQL.
+More code: [Accountability Partner](https://github.com/alfredmuriu/Accountabilty_Partner), a WhatsApp bot for daily goals, and a [blood donation management system](https://github.com/alfredmuriu/BloodDonationManagementSystem) built with a team in Django.
 
 ## Tools I use
 
-| Area | Tools |
-|---|---|
-| Frontend | TypeScript, JavaScript, React, Next.js, Tailwind CSS |
-| Backend | Python, Django, FastAPI, Node.js, REST APIs |
-| Data | PostgreSQL, MySQL, Supabase, Prisma |
-| AI | Claude, Gemini, OpenAI, Vertex AI, scikit-learn |
-| Integrations | M-Pesa Daraja, WhatsApp Cloud API, Twilio |
+<p><img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,django,fastapi,html,css,postgres,supabase,redis,arduino,git,vercel,latex&perline=8" alt="Python, JavaScript, TypeScript, React, Next.js, Django, FastAPI, HTML, CSS, PostgreSQL, Supabase, Redis, Arduino, Git, Vercel, LaTeX"></p>
 
-## Background
+I also work with the Claude, Gemini, OpenAI and Vertex AI APIs.
 
-- Represented Kenya at the International Mathematical Olympiad in Japan (2023) and the UK (2024)
-- ISC2 Certified in Cybersecurity (CC)
-- Completed EC-Council's CEH v13 series
-- BSc Informatics and Computer Science, Strathmore University, 2024–2028
+## Experience
+
+| When | Role | Where |
+|---|---|---|
+| 2026 – Present | Co-Founder & Backend Engineer | Selene |
+| Jan 2026 – Present | Videographer (part-time) | Agrikima Limited |
+| Nov 2025 – Sep 2026 | Technical Digitizer (part-time) | Open University of Kenya |
+| Oct 2025 – Mar 2026 | Full Stack Developer | Agrikima Limited |
+| Sep – Nov 2024 | Mathematics Tutor | Jamhuri High School |
+
+## Mathematics and certifications
+
+- **International Mathematical Olympiad:** represented Kenya in Bath, UK (2024) and Chiba, Japan (2023)
+- **Kenya Mathematical Olympiad:** 3rd nationally (September 2023)
+- **ISC2:** Certified in Cybersecurity (2024)
